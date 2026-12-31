@@ -1,0 +1,17 @@
+// Informe individual en PDF (lo usan el estudiante y el panel docente)
+const fechaL = f => new Date(f).toLocaleString("es-EC", { dateStyle: "medium", timeStyle: "short" });
+function consejo(r) {
+  const o = ACTIVIDADES.filter(a => a.objetiva && r.act[a.id]?.hecha).sort((a, b) => r.act[a.id].mejor - r.act[b.id].mejor), c = []; if (!o.length) return ["Aún no hay actividades calificadas."];
+  const b = o.filter(a => r.act[a.id].mejor >= 9), m = o.filter(a => r.act[a.id].mejor < 7); if (b.length) c.push(`Fortalezas: ${b.slice(-4).map(a => a.t).join("; ")}.`); if (m.length) c.push(`Conviene repetir: ${m.slice(0, 4).map(a => a.t).join("; ")}.`); const f = ACTIVIDADES.filter(a => !r.act[a.id]?.hecha); if (f.length) c.push(`Falta completar ${f.length} de 15 actividades.`); if (r.act.laboratorio?.hecha || r.act.emociones?.hecha) c.push("Las actividades creativas están pendientes de revisión docente."); return c;
+}
+async function informePDF(r) {
+  const D = await Exportar.doc("Informe individual de actividades", CONFIG.tema); D.tabla([{ n: "Estudiante", w: 74 }, { n: "Nivel", w: 28 }, { n: "Paralelo", w: 24 }, { n: "Fecha del informe", w: 48 }], [[r.est.nombre, r.est.nivel, r.est.paralelo, fechaL(new Date())]]);
+  D.tabla([{ n: "Calificación automática", w: 50 }, { n: "Promedio de lo realizado", w: 46 }, { n: "Progreso", w: 24 }, { n: "Tiempo", w: 28 }, { n: "Experiencia", w: 26 }], [[`${r.nota.toFixed(2)} / 10`, r.notaRealizadas == null ? "-" : `${r.notaRealizadas.toFixed(2)} / 10`, r.progreso + " %", mmss(r.seg), r.xp + " XP"]]);
+  D.t("La calificación automática promedia las 13 actividades objetivas; las no realizadas cuentan como 0. Aciertos y errores suman todos los intentos; la nota es la mejor obtenida. Las actividades 13 y 14 las califica el docente.", { s: 8.5, c: [90, 100, 120] }); D.h("Actividades");
+  D.tabla([{ n: "Actividad", w: 62 }, { n: "Intentos", w: 16 }, { n: "Aciertos", w: 17 }, { n: "Errores", w: 16 }, { n: "Nota", w: 21 }, { n: "Tiempo", w: 20 }, { n: "Fecha", w: 22 }], ACTIVIDADES.map(a => { const s = r.act[a.id]; return s?.hecha ? [`${a.n}. ${a.t}`, s.intentos, a.objetiva ? s.ok : "-", a.objetiva ? s.mal : "-", a.objetiva ? s.mejor.toFixed(2) : "Pendiente de revisión", mmss(s.seg), new Date(s.fecha).toLocaleDateString("es-EC")] : [`${a.n}. ${a.t}`, "0", "-", "-", "No realizada", s ? mmss(s.seg) : "-", "-"]; }));
+  D.h("Retroalimentación"); consejo(r).forEach(t => D.t("- " + t)); const e = ACTIVIDADES.flatMap(a => (r.act[a.id]?.errores || []).slice(0, 3).map(x => `${a.n}. ${x}`)); if (e.length) { D.t("Conceptos para repasar:", { b: true }); e.slice(0, 18).forEach(x => D.t("- " + x, { s: 9 })); }
+  D.t(`Nivel alcanzado: ${r.nivel}. Insignias: ${INSIGNIAS.filter(i => r.insignias.includes(i.id)).map(i => i.n).join(", ") || "ninguna todavía"}.`);
+  const em = r.act.emociones?.datos?.obs; if (em) { D.h("Actividad 13. Observaciones (pendiente de revisión docente)"); Object.entries(em).forEach(([k, x]) => { D.t(`${VERS[k].n}: ${x.car.join(", ")}`, { b: true }); D.t(x.txt); }); }
+  const lb = r.act.laboratorio?.datos; if (lb) { D.nueva(); D.h("Actividad 14. Laboratorio del arreglista (pendiente de revisión docente)", 14); for (const v of ["A", "B", "C"]) { D.cabe(120); await paginaVersion(D, v, lb[v], lb.txt[v]); D.esp(3); } D.cabe(75); D.h("Rúbrica docente"); D.tabla([{ n: "Criterio", w: 52 }, { n: "Indicador observable", w: 84 }, { n: "Máximo", w: 18 }, { n: "Puntaje", w: 20 }], [...RUBRICA.map(x => [x.n, x.i, x.p, ""]), ["TOTAL", "", 10, ""]]); }
+  return D.blob();
+}
