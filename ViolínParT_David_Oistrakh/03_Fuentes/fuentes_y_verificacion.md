@@ -22,6 +22,9 @@ Consulta: 1 de enero de 2027. «Leída» = página abierta y revisada. «Extract
 - **Premio Stalin.** Unas fuentes dicen 1942 y otras 1943. No se usa.
 - **Ciudad del estreno de Miaskovski.** Presto Music dice Leningrado; IMSLP y MusicWeb, Moscú. El vídeo no nombra la ciudad.
 
+- **Ruta del mapa.** Representa de forma esquemática el avance por Pskov hacia Leningrado en 1941. No reproduce posiciones de unidades.
+- **Metrónomo.** La radio de Leningrado emitía un metrónomo durante el asedio. Es un hecho ampliamente divulgado, pero no he abierto una fuente concreta para este proyecto.
+
 ## Enlaces
 
 - https://music-museum.ru/collections/expomusic/zapiska-stalina.html

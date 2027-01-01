@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Libre Franklin,62,&H00E6F2FA,&H0,&H00100C0A,&H78000000,-1,0,0,0,100,100,0,0,1,4.5,2.5,2,110,110,352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.02,0:00:03.93,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Leningrado, 1943.{\c&HE6F2FA&}
+Dialogue: 0,0:00:03.95,0:00:05.14,S,,0,0,0,,{\fad(110,90)\blur0.6}Suena la alarma aérea
+Dialogue: 0,0:00:05.16,0:00:07.07,S,,0,0,0,,{\fad(110,90)\blur0.6}en mitad de un concierto.
+Dialogue: 0,0:00:07.17,0:00:09.49,S,,0,0,0,,{\fad(110,90)\blur0.6}Y el violinista\Nno deja de tocar.
+Dialogue: 0,0:00:10.60,0:00:12.56,S,,0,0,0,,{\fad(110,90)\blur0.6}Su historia había comenzado
+Dialogue: 0,0:00:12.58,0:00:13.89,S,,0,0,0,,{\fad(110,90)\blur0.6}en {\c&H6BC4F2&}Odesa{\c&HE6F2FA&}, en {\c&H6BC4F2&}1908{\c&HE6F2FA&},
+Dialogue: 0,0:00:13.91,0:00:16.41,S,,0,0,0,,{\fad(110,90)\blur0.6}cuando todavía existía\Nel Imperio ruso.
+Dialogue: 0,0:00:17.60,0:00:19.39,S,,0,0,0,,{\fad(110,90)\blur0.6}A los cinco años\Nya estudiaba violín
+Dialogue: 0,0:00:19.41,0:00:21.50,S,,0,0,0,,{\fad(110,90)\blur0.6}con el maestro\N{\c&H6BC4F2&}Piotr Stoliarski{\c&HE6F2FA&}.
+Dialogue: 0,0:00:22.44,0:00:25.68,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1917{\c&HE6F2FA&}, la {\c&H6BC4F2&}Revolución rusa{\c&HE6F2FA&}\Npuso fin
+Dialogue: 0,0:00:25.70,0:00:28.03,S,,0,0,0,,{\fad(110,90)\blur0.6}al mundo en el que había nacido.
+Dialogue: 0,0:00:28.73,0:00:30.07,S,,0,0,0,,{\fad(110,90)\blur0.6}Veinte años después,\Nen {\c&H6BC4F2&}Bruselas{\c&HE6F2FA&},
+Dialogue: 0,0:00:30.09,0:00:32.70,S,,0,0,0,,{\fad(110,90)\blur0.6}ganó el primer premio\Ndel {\c&H6BC4F2&}Concurso Eugène Ysaÿe{\c&HE6F2FA&}.
+Dialogue: 0,0:00:32.78,0:00:35.97,S,,0,0,0,,{\fad(110,90)\blur0.6}Y en {\c&H6BC4F2&}1939{\c&HE6F2FA&} estrenó el concierto
+Dialogue: 0,0:00:35.99,0:00:38.26,S,,0,0,0,,{\fad(110,90)\blur0.6}que {\c&H6BC4F2&}Nikolái Miaskovski{\c&HE6F2FA&}\Nle dedicó.
+Dialogue: 0,0:00:39.40,0:00:41.44,S,,0,0,0,,{\fad(110,90)\blur0.6}Pero en {\c&H6BC4F2&}1941{\c&HE6F2FA&},
+Dialogue: 0,0:00:41.46,0:00:44.17,S,,0,0,0,,{\fad(110,90)\blur0.6}la Alemania nazi invadió\Nla Unión Soviética.
+Dialogue: 0,0:00:44.19,0:00:46.09,S,,0,0,0,,{\fad(110,90)\blur0.6}Y Leningrado\Nquedó sitiada.
+Dialogue: 0,0:00:46.61,0:00:49.20,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Oistrakh{\c&HE6F2FA&} voló de noche\Na la ciudad cercada.
+Dialogue: 0,0:00:49.22,0:00:51.86,S,,0,0,0,,{\fad(110,90)\blur0.6}Tocaba a {\c&H6BC4F2&}Chaikovski{\c&HE6F2FA&}\Ncuando sonó la sirena.
+Dialogue: 0,0:00:54.12,0:00:56.81,S,,0,0,0,,{\fad(110,90)\blur0.6}«Nadie se levantó siquiera»,\Ncontaría después.
+Dialogue: 0,0:00:56.87,0:00:59.01,S,,0,0,0,,{\fad(110,90)\blur0.6}«Y toqué el concierto\Nhasta el final».
+Dialogue: 0,0:01:01.01,0:01:02.90,S,,0,0,0,,{\fad(110,90)\blur0.6}Porque hay momentos\Nen los que hacer música
+Dialogue: 0,0:01:02.92,0:01:05.00,S,,0,0,0,,{\fad(110,90)\blur0.6}también es una forma\Nde {\c&H6BC4F2&}resistencia{\c&HE6F2FA&}.
+Dialogue: 0,0:01:05.03,0:01:05.50,S,,0,0,0,,{\fad(110,90)\blur0.6}Su nombre era

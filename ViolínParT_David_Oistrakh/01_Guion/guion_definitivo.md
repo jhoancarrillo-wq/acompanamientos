@@ -1,6 +1,6 @@
 # David Oistrakh — El violín que desafió a la guerra
 
-Guion definitivo propuesto · español · duración objetivo 70 s · pendiente de aprobación
+Guion definitivo aprobado · español · 70 s
 
 | Escena | Tiempo | Narración | Texto en pantalla |
 |---|---|---|---|
