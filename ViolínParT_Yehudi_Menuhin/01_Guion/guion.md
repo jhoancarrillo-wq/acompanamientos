@@ -1,6 +1,6 @@
 # Yehudi Menuhin: el violín que tocó en Belsen
 
-Guion para aprobar · español · 75 s
+Guion definitivo, aprobado y producido · español · 75 s
 
 | Escena | Tiempo | Narración |
 |---|---|---|

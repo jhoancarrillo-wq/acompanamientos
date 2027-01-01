@@ -43,7 +43,11 @@ Consulta: 1 de enero de 2027. «Leída» = página abierta. «Extracto» = vista
 |---|---|---|
 | Con Bruno Walter, Berlín, 1929 | Bundesarchiv 102-12786 | CC BY-SA 3.0 DE |
 | Retrato publicitario, 1937 | Desconocido | Dominio público |
-| Retrato con violín, 1941 | Annemarie Heinrich | Dominio público. La ficha lo declara para Argentina; falta confirmar EE. UU. |
+| Retrato con violín, 1941 | Annemarie Heinrich | Dominio público en Argentina (PD-AR-Photo) y en EE. UU. (PD-1996; la copia publicitaria de 1943, PD-Pre1978), según sus fichas de Commons |
 | Retrato, 1976 | Allan Warren | CC BY-SA 3.0 |
+
+## Música
+
+Beethoven, sonata n.º 9 op. 47 «a Kreutzer», I. Paul Rosenthal (violín) y Edward Auer (piano), 1982. IMSLP #84723, EFF Open Audio License: exige atribución e IMSLP la considera compatible con CC BY-SA. No es la grabación de Menuhin ni la de Belsen.
 
 La carta y las salas son recreaciones. Anita Lasker-Wallfisch figura como viva, por lo que no se usa ni se recrea su rostro.
