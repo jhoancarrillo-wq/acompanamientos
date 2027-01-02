@@ -44,5 +44,16 @@ LCCN 2014710013, 2014710063 y 2014711318 (Heifetz), y retratos de Elman y Godows
 
 ## Música
 
-Grabación publicada en EE. UU. antes de 1923: allí, de dominio público desde 2022. Transferencia de un disco de 78 rpm de Internet Archive.
-Aun así, las plataformas pueden generar una reclamación automática, porque hay reediciones comerciales de la misma grabación.
+Las tres grabaciones son de Heifetz y se publicaron en EE. UU. hace más de cien años: allí son de dominio público. Son transferencias de discos de 78 rpm, descargadas de Internet Archive.
+
+| Obra | Grabación | Procedencia |
+|---|---|---|
+| Schubert-Wilhelmj, *Ave Maria*, con André Benoist (piano) | Victor C-21072, 9-11-1917 | Internet Archive; fecha en la Discography of American Historical Recordings |
+| Mendelssohn, final del concierto en mi menor | Victor 74721, 1922 según la ficha | [Internet Archive](https://archive.org/details/1922-concerto-in-e-minor-finale-mendelssohn-jasha-heifetz-vic-74721-acoustic) |
+| Bazzini, *La ronde des lutins* | 19-12-1917 según la ficha | [Internet Archive](https://archive.org/details/la-ronde-des-lutins_202411) |
+
+Se redujo el ruido de superficie, se igualó el volumen y se añadió reverberación de sala. El tono y la velocidad no se han tocado.
+
+Las plataformas pueden generar una reclamación automática, porque hay reediciones comerciales de las mismas grabaciones. Con los datos de esta tabla se puede impugnar.
+
+Los efectos (papel, lluvia, camión, aviones, oleaje) son sintéticos y propios.
