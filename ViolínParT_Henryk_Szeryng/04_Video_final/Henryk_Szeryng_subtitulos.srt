@@ -1,149 +1,197 @@
 1
-00:00:00,210 --> 00:00:02,115
+00:00:00,220 --> 00:00:02,780
 Henryk Szeryng tenía
-un Stradivarius
+un Stradivarius.
 
 2
-00:00:02,135 --> 00:00:03,930
-de cuarenta mil dólares.
+00:00:02,800 --> 00:00:04,940
+Pagó por él
+cuarenta mil dólares.
 
 3
-00:00:04,840 --> 00:00:06,180
-Y lo regaló.
+00:00:04,960 --> 00:00:06,740
+En 2025, otro se subastó
 
 4
-00:00:07,990 --> 00:00:10,690
-Nació en Polonia en 1918.
+00:00:06,760 --> 00:00:08,380
+por más de
+once millones.
 
 5
-00:00:10,830 --> 00:00:12,940
+00:00:08,660 --> 00:00:10,250
+Y él lo regaló.
+
+6
+00:00:12,070 --> 00:00:14,760
+Nació en Polonia en 1918.
+
+7
+00:00:14,880 --> 00:00:16,990
 A los catorce años
 ya tocaba a Brahms
 
-6
-00:00:12,960 --> 00:00:14,200
+8
+00:00:17,010 --> 00:00:18,230
 con orquesta.
 
-7
-00:00:14,300 --> 00:00:16,470
-Seis años después
-llegó la guerra.
-
-8
-00:00:16,890 --> 00:00:19,100
-Hablaba tantos idiomas
-que el general Sikorski
-
 9
-00:00:19,120 --> 00:00:20,660
-lo hizo su intérprete.
+00:00:18,250 --> 00:00:21,844
+En 1939, la Alemania nazi
+y la Unión Soviética
 
 10
-00:00:20,680 --> 00:00:22,311
+00:00:21,864 --> 00:00:23,310
+invadieron su país.
+
+11
+00:00:23,690 --> 00:00:24,825
+Hablaba tantos idiomas
+
+12
+00:00:24,845 --> 00:00:27,150
+que fue intérprete
+del general Sikorski,
+
+13
+00:00:27,170 --> 00:00:28,950
+el primer ministro de Polonia,
+
+14
+00:00:28,970 --> 00:00:30,680
+exiliado en Londres.
+
+15
+00:00:30,730 --> 00:00:32,346
 Y dio más de
 trescientos conciertos
 
-11
-00:00:22,331 --> 00:00:23,880
-para soldados heridos.
+16
+00:00:32,366 --> 00:00:33,742
+para soldados aliados, heridos
 
-12
-00:00:24,560 --> 00:00:27,527
-En 1942 fueron a México
+17
+00:00:33,762 --> 00:00:35,640
+en la Segunda Guerra Mundial.
 
-13
-00:00:27,547 --> 00:00:30,150
-a pedir asilo para
-miles de polacos.
+18
+00:00:36,240 --> 00:00:38,037
+Los soviéticos habían
+deportado a Siberia
 
-14
-00:00:30,450 --> 00:00:32,513
+19
+00:00:38,057 --> 00:00:40,540
+a miles de polacos,
+que se quedaron sin hogar.
+
+20
+00:00:40,710 --> 00:00:43,673
+En 1942, Sikorski y Szeryng
+
+21
+00:00:43,693 --> 00:00:46,430
+fueron a México
+a pedir asilo para ellos.
+
+22
+00:00:46,450 --> 00:00:48,571
 «La interpretación
 más difícil de mi vida»,
 
-15
-00:00:32,533 --> 00:00:33,490
+23
+00:00:48,591 --> 00:00:49,560
 la llamó.
 
-16
-00:00:34,360 --> 00:00:35,950
+24
+00:00:50,450 --> 00:00:52,070
 México dijo que sí.
 
-17
-00:00:36,350 --> 00:00:37,466
-Más de mil cuatrocientos
+25
+00:00:52,250 --> 00:00:54,508
+Más de mil cuatrocientos,
+familias y niños,
 
-18
-00:00:37,486 --> 00:00:39,530
+26
+00:00:54,528 --> 00:00:56,720
 encontraron refugio
 en Guanajuato.
 
-19
-00:00:39,660 --> 00:00:41,480
+27
+00:00:56,740 --> 00:00:58,530
 Y él se hizo mexicano.
 
-20
-00:00:42,640 --> 00:00:45,407
-En 1954, Arthur Rubinstein
+28
+00:00:59,880 --> 00:01:02,158
+En 1954, en un hotel
 
-21
-00:00:45,427 --> 00:00:46,920
-lo oyó tocar a Bach.
+29
+00:01:02,178 --> 00:01:03,720
+de la Ciudad de México,
 
-22
-00:00:47,040 --> 00:00:48,680
-«Me hizo llorar», recordó.
+30
+00:01:03,740 --> 00:01:05,544
+tocó a Bach para
+Arthur Rubinstein:
 
-23
-00:00:48,700 --> 00:00:51,400
+31
+00:01:05,564 --> 00:01:08,990
+polaco como él y uno de los
+grandes pianistas del siglo.
+
+32
+00:01:09,030 --> 00:01:11,280
+«Me hizo llorar»,
+recordó Rubinstein.
+
+33
+00:01:11,300 --> 00:01:14,000
 Y lo animó a volver
 a los grandes escenarios.
 
-24
-00:00:52,480 --> 00:00:53,830
+34
+00:01:15,330 --> 00:01:16,670
 Se hizo famoso.
 
-25
-00:00:53,850 --> 00:00:56,130
+35
+00:01:16,690 --> 00:01:18,980
 Y empezó a regalar
 sus violines.
 
-26
-00:00:56,150 --> 00:00:58,330
+36
+00:01:19,000 --> 00:01:21,180
 El Stradivarius,
 a Jerusalén.
 
-27
-00:00:58,350 --> 00:00:59,960
+37
+00:01:21,200 --> 00:01:22,800
 Un Guarneri, a México.
 
-28
-00:00:59,980 --> 00:01:01,690
+38
+00:01:22,820 --> 00:01:24,540
 Otros, a sus alumnos.
 
-29
-00:01:02,240 --> 00:01:03,130
+39
+00:01:25,090 --> 00:01:25,990
 ¿Por qué?
 
-30
-00:01:03,150 --> 00:01:05,950
+40
+00:01:26,010 --> 00:01:28,820
 «La posesión
 no es solo física», explicó.
 
-31
-00:01:05,990 --> 00:01:08,760
+41
+00:01:28,840 --> 00:01:31,700
 Sentía que seguía vibrando
 con quienes los tocaban.
 
-32
-00:01:09,640 --> 00:01:11,050
+42
+00:01:32,490 --> 00:01:33,900
 ¿De quién es un violín?
 
-33
-00:01:11,070 --> 00:01:11,760
+43
+00:01:33,920 --> 00:01:34,601
 ¿De quien lo tiene
 
-34
-00:01:11,780 --> 00:01:13,270
+44
+00:01:34,621 --> 00:01:36,100
 o de quien
 lo hace sonar?
