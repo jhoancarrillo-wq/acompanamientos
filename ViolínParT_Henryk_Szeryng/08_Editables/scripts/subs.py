@@ -21,5 +21,5 @@ g=lambda t:f'{int(t//3600)}:{int(t//60%60):02}:{t%60:05.2f}'
 def ev(a,b,x):
     x=x.replace('|','\\N');x=re.sub(r'\*(.+?)\*',r'{\\c&H6BC4F2&}\1{\\c&HE6F2FA&}',x);return f'Dialogue: 0,{g(a)},{g(b)},S,,0,0,0,,{{\\fad(110,90)\\blur0.6}}{x}'
 # «¿De quién es un violín?» ya es título en pantalla
-open('out.ass','w').write(H+'\n'.join(ev(a,b,x) for a,b,x,k in W if k!='9a')+'\n')
+open('out.ass','w').write(H+'\n'.join(ev(a,b,x).replace('{\\fad','{\\an5\\pos(540,1392)\\fad',k=='9b') for a,b,x,k in W if k!='9a')+'\n')
 for w in W: print(round(w[0],2),round(w[1],2),w[2],round(len(w[2])/(w[1]-w[0]),1))
