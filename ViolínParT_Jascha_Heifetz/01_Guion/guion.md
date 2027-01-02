@@ -22,7 +22,7 @@ Guion definitivo · español · 97 s (64 s de voz con la lectura provisional)
   - Final del concierto de Mendelssohn, disco de 1922, en las escenas 2 a 4.
   - *La ronda de los duendes* de Bazzini, diciembre de 1917, en la escena 5.
 - **La misma frase, dos veces.** La frase del *Ave Maria* que abre el video se apaga cuando desaparece el público. Vuelve entera para el soldado.
-- **Su imagen, desde el primer segundo.** Las dos primeras escenas llevan a Heifetz recortado de fotos auténticas, para que se sepa de quién se habla.
+- **Su imagen, desde el primer segundo.** Las dos primeras escenas llevan a Heifetz recortado de fotos auténticas, para que se sepa de quién se habla. En la escena del soldado vuelve el mismo recorte, en la misma sala, ahora vacía.
 - **No se afirma qué tocó para el soldado,** ni dónde ni cuándo fue. Las fuentes leídas no lo dicen.
 - **«Una de sus mejores», no «la mejor».** Las fuentes difieren y se usa la versión prudente.
 - **No se inventa el rostro ni el nombre del soldado.** Es una silueta, con el rótulo «Recreación».

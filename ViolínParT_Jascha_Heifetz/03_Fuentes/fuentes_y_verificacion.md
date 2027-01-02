@@ -40,7 +40,7 @@ Solo se usan negativos de Bain News Service (Biblioteca del Congreso, sin restri
 LCCN 2014710013, 2014710063, 2014711318 y 2014714969 (Heifetz), y retratos de Elman y Godowsky.
 
 - **Corrección.** La copia de LCCN 2014710013 en Commons está invertida: el violín aparece en la mano derecha. Se ha volteado.
-- **Recortes del principio.** En la sala aparece Heifetz recortado de LCCN 2014710013, y en Vilna, de LCCN 2014714969. Solo se quitó el fondo y se dio tono sepia: rostro, manos, violín y arco son los de la foto. En Vilna un rótulo avisa de que la foto es de adulto.
+- **Recortes.** En la sala, llena y vacía, aparece Heifetz recortado de LCCN 2014710013, y en Vilna, de LCCN 2014714969. Solo se quitó el fondo y se dio tono sepia: rostro, manos, violín y arco son los de la foto. En Vilna un rótulo avisa de que la foto es de adulto; en la escena del soldado, de que la foto es de hacia 1920 y no hay imagen de aquel concierto.
 - **Descartadas.** Las fotos posteriores a 1930 que Commons marca como dominio público. Algunas de sus fichas citan agencias comerciales (Everett, SZ Photo).
 
 ## Música
