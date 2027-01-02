@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Libre Franklin,62,&H00E6F2FA,&H0,&H00100C0A,&H78000000,-1,0,0,0,100,100,0,0,1,4.5,2.5,2,110,110,352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.38,0:00:02.78,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Julio de 1945.{\c&HE6F2FA&}
+Dialogue: 0,0:00:02.80,0:00:04.85,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}Bergen-Belsen{\c&HE6F2FA&}, un campo\Nde concentración
+Dialogue: 0,0:00:04.87,0:00:07.18,S,,0,0,0,,{\fad(110,90)\blur0.6}recién liberado,\Nun violinista sale a tocar.
+Dialogue: 0,0:00:07.20,0:00:08.61,S,,0,0,0,,{\fad(110,90)\blur0.6}Se llama {\c&H6BC4F2&}Yehudi{\c&HE6F2FA&}.
+Dialogue: 0,0:00:09.40,0:00:11.32,S,,0,0,0,,{\fad(110,90)\blur0.6}Antes de que naciera,\Nen {\c&H6BC4F2&}Nueva York{\c&HE6F2FA&},
+Dialogue: 0,0:00:11.34,0:00:13.32,S,,0,0,0,,{\fad(110,90)\blur0.6}una casera presumió\Nante sus padres
+Dialogue: 0,0:00:13.34,0:00:14.75,S,,0,0,0,,{\fad(110,90)\blur0.6}de no aceptar judíos.
+Dialogue: 0,0:00:14.77,0:00:16.08,S,,0,0,0,,{\fad(110,90)\blur0.6}Su madre decidió que el niño
+Dialogue: 0,0:00:16.10,0:00:17.86,S,,0,0,0,,{\fad(110,90)\blur0.6}llevaría esa palabra\Npor nombre.
+Dialogue: 0,0:00:17.88,0:00:19.38,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}«Yehudi»{\c&HE6F2FA&}: judío.
+Dialogue: 0,0:00:20.69,0:00:22.92,S,,0,0,0,,{\fad(110,90)\blur0.6}A los doce años\Ndeslumbró en {\c&H6BC4F2&}Berlín{\c&HE6F2FA&}.
+Dialogue: 0,0:00:23.95,0:00:26.55,S,,0,0,0,,{\fad(110,90)\blur0.6}Cuatro años después,\Nlos nazis tomaron el poder.
+Dialogue: 0,0:00:28.12,0:00:31.31,S,,0,0,0,,{\fad(110,90)\blur0.6}No volvió a Alemania\Nhasta {\c&H6BC4F2&}julio de 1945{\c&HE6F2FA&},
+Dialogue: 0,0:00:31.33,0:00:33.44,S,,0,0,0,,{\fad(110,90)\blur0.6}para tocar ante\Nlos supervivientes.
+Dialogue: 0,0:00:34.31,0:00:36.45,S,,0,0,0,,{\fad(110,90)\blur0.6}Entre el público estaba\N{\c&H6BC4F2&}Anita Lasker{\c&HE6F2FA&},
+Dialogue: 0,0:00:36.47,0:00:39.17,S,,0,0,0,,{\fad(110,90)\blur0.6}violonchelista de la\Norquesta de Auschwitz.
+Dialogue: 0,0:00:39.19,0:00:41.40,S,,0,0,0,,{\fad(110,90)\blur0.6}«¿Quién habría creído\Nque el campo de Belsen
+Dialogue: 0,0:00:41.42,0:00:43.64,S,,0,0,0,,{\fad(110,90)\blur0.6}oiría tocar a\N{\c&H6BC4F2&}Yehudi Menuhin{\c&HE6F2FA&}?», escribió.
+Dialogue: 0,0:00:43.66,0:00:46.32,S,,0,0,0,,{\fad(110,90)\blur0.6}Aunque quien la dejó\Nhipnotizada fue el pianista.
+Dialogue: 0,0:00:46.34,0:00:48.05,S,,0,0,0,,{\fad(110,90)\blur0.6}Era {\c&H6BC4F2&}Benjamin Britten{\c&HE6F2FA&}.
+Dialogue: 0,0:00:49.55,0:00:52.10,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1947{\c&HE6F2FA&} tocó en {\c&H6BC4F2&}Berlín{\c&HE6F2FA&},
+Dialogue: 0,0:00:52.12,0:00:53.63,S,,0,0,0,,{\fad(110,90)\blur0.6}también para los alemanes.
+Dialogue: 0,0:00:53.65,0:00:55.78,S,,0,0,0,,{\fad(110,90)\blur0.6}Muchos supervivientes\Nlo boicotearon.
+Dialogue: 0,0:00:57.03,0:00:59.47,S,,0,0,0,,{\fad(110,90)\blur0.6}Al día siguiente fue a verlos,\Nsin su violín.
+Dialogue: 0,0:00:59.49,0:01:02.40,S,,0,0,0,,{\fad(110,90)\blur0.6}«El {\c&H6BC4F2&}amor{\c&HE6F2FA&}, y no el odio,\Ncurará el mundo», les dijo.
+Dialogue: 0,0:01:02.56,0:01:04.12,S,,0,0,0,,{\fad(110,90)\blur0.6}Uno de ellos respondió:
+Dialogue: 0,0:01:04.14,0:01:06.87,S,,0,0,0,,{\fad(110,90)\blur0.6}«Usted y nosotros no tenemos\Nun {\c&H6BC4F2&}idioma en común{\c&HE6F2FA&}».
