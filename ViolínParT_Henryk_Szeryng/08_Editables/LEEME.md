@@ -4,6 +4,7 @@
 - `scripts/`: preparación de capas, sonido, mezcla y subtítulos. Son los guiones de trabajo originales: esperan la estructura de carpetas de producción y algunas rutas deben ajustarse.
 - `audio/`: voz, música y efectos por separado, más la mezcla final.
 - `out.ass`: subtítulos con estilo.
+- `fotos_originales/`: las fotografías de archivo sin retocar.
 
 ## Cambiar la voz provisional por la tuya
 

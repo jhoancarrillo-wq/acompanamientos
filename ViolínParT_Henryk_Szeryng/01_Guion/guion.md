@@ -1,6 +1,6 @@
 # Henryk Szeryng: el hombre que regalaba violines
 
-Guion para aprobar · español · 75 s (64 s de voz con la lectura provisional)
+Guion aprobado · español · 75 s (64 s de voz con la lectura provisional)
 
 | Escena | Tiempo | Narración |
 |---|---|---|

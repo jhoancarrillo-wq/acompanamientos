@@ -43,7 +43,17 @@ Consulta: 2 de enero de 2027. «PDF» = leída en el documento que aportaste.
 | Imagen | Autor | Licencia |
 |---|---|---|
 | Szeryng en Schiphol, 1-7-1964 | Harry Pot / Anefo, Nationaal Archief | CC BY-SA 3.0, según Commons |
-| Refugiados en Santa Rosa, 1943-1946 (campo y procesión) | Foreign Economic Administration, National Archives (NAID 1692879) | Registros del gobierno de EE. UU.; probable dominio público, falta confirmar si consta autor externo. Unos 500-650 px de ancho |
+| Refugiados en Santa Rosa, 1943-1946 (campo y procesión) | Foreign Economic Administration, National Archives (NAID 1692879) | Registros de un organismo del gobierno de EE. UU. publicados por su Archivo Nacional; probable dominio público, pero la ficha consultada no indica autor ni régimen de uso. Unos 500-650 px de ancho |
 
 Las fotos del artículo de Tarisio pertenecen a la colección de Tully Potter y no se usan. El violín ilustrado no reproduce el «Hercules».
 Mapa: costas de Natural Earth, dominio público.
+
+## Música
+
+| Obra | Procedencia | Licencia |
+|---|---|---|
+| Bach, sonata n.º 1 BWV 1001, Adagio (toma 1) | Goodenough College, Londres, 22-9-2014. https://archive.org/details/Bach1stViolinSonata_092014 | CC0 1.0 |
+| Bach, partita n.º 2 BWV 1004, Alemanda (toma 1) | Queen Mary University, Londres, 18-4-2013. https://archive.org/details/BachAllemanda_18042013 | CC0 1.0 |
+
+La ficha no nombra al intérprete. Se descartó la *Chacona* de Ben Goldstein (CC BY-SA 3.0, Wikimedia Commons) porque el servidor rechazó la descarga. La *Chacona* de Ray Chen (CC BY-ND) no permite montajes.
+Según *Los Angeles Times*, Rubinstein oyó a Szeryng tocar «sonatas» de Bach; otra fuente dice la *Chacona*. El video no afirma que sonara esta obra.

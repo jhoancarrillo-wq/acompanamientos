@@ -8,11 +8,11 @@ Durante la guerra fue el intérprete de una misión que buscaba asilo para miles
 
 ¿De quién es un violín: de quien lo tiene o de quien lo hace sonar? Te leo en comentarios.
 
-#HenrykSzeryng #violín #violinista #Stradivarius #Guarneri #Bach #Chacona #México #músicaclásica #historiadelamúsica #ViolínParT
+#HenrykSzeryng #violín #violinista #Stradivarius #Guarneri #Bach #México #músicaclásica #historiadelamúsica #ViolínParT
 
 ## Créditos (pegar en la descripción de YouTube o en el primer comentario)
 
-Música: J. S. Bach, Chacona de la partita n.º 2, BWV 1004. Ben Goldstein, violín. CC BY-SA 3.0, vía Wikimedia Commons (colección Al Goldstein, Pandora Music). Fragmentos editados.
+Música: J. S. Bach, Adagio de la sonata n.º 1, BWV 1001 (Londres, 2014) y Alemanda de la partita n.º 2, BWV 1004 (Londres, 2013). Intérprete no indicado. CC0, vía Internet Archive. Fragmentos editados.
 Fotos: Henryk Szeryng, 1964, Harry Pot / Anefo, Nationaal Archief, CC BY-SA 3.0. Colonia Santa Rosa, National Archives (EE. UU.), NAID 1692879. Imágenes recortadas, coloreadas y animadas.
 Citas: Miguel Salmón del Real; «Los Angeles Times», 4-3-1988; Tully Potter, Tarisio, 2018. Traducción propia.
 Mapa: Natural Earth. Recreación artística; los violines ilustrados no reproducen los instrumentos reales. Video publicado con licencia CC BY-SA 4.0.
@@ -27,4 +27,4 @@ El hombre que regalaba violines | Henryk Szeryng
 
 ## Comentarios
 
-La música no es de Szeryng: si alguien pregunta, el violinista es Ben Goldstein.
+La música no la toca Szeryng. Si alguien pregunta: son dos grabaciones de Bach cedidas al dominio público (CC0) cuyo intérprete no figura en la ficha.
