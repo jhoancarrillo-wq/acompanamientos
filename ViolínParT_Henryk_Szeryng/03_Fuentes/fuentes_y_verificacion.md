@@ -18,6 +18,13 @@ Consulta: 2 de enero de 2027. «PDF» = leída en el documento que aportaste.
 | Regala el Andrea Guarneri «Santa Teresa» a México, enero de 1974 | Verificado | Tarisio (sin fecha); Salmón del Real |
 | Regala violines a Shlomo Mintz, Enrique Espín Yépez y el Principado de Mónaco | Verificado | Tarisio |
 | «Possession is not only physical» y la «vibración simultánea» con quienes los tocan | Verificado | Tarisio |
+| Un Stradivarius de 1714, el «Joachim-Ma», se vendió en Sotheby's por 11,25 millones de dólares, comisión incluida, en febrero de 2025 | Verificado en resúmenes de buscador | The Strad; NPR; New England Conservatory |
+| Valor actual del «Hercules» | No consta: no se ha encontrado tasación pública | — |
+| Sikorski, primer ministro de Polonia en el exilio, en Gran Bretaña | Verificado | Salmón del Real; *LA Times* |
+| Conciertos para heridos y enfermos de las fuerzas aliadas en la Segunda Guerra Mundial | Verificado, en palabras de Szeryng | Tarisio |
+| Alemania y la URSS invadieron Polonia en septiembre de 1939; los soviéticos deportaron a polacos a Siberia | Verificado | Archivos Nacionales de EE. UU. |
+| Entre los refugiados había familias, niños y huérfanos | Verificado | Archivos Nacionales de EE. UU. |
+| El hotel estaba frente a la Alameda, en Ciudad de México; Rubinstein actuaba en Bellas Artes | Verificado en una sola fuente | Salmón del Real |
 
 ## Puntos en los que las fuentes no coinciden
 
@@ -37,6 +44,8 @@ Consulta: 2 de enero de 2027. «PDF» = leída en el documento que aportaste.
 - https://text-message.blogs.archives.gov/2011/04/22/little-poland-en-la-hacienda
 - https://en.wikipedia.org/wiki/Henryk_Szeryng
 - *The Press*, 15-1-1974 (Papers Past): acceso denegado; solo extracto del buscador
+- https://www.thestrad.com/news/1714-joachim-ma-stradivari-violin-fetches-11-25-million-at-auction/19260.article
+- https://npr.org/2025/02/08/nx-s1-5290972/stradivarius-violin-auction-short-record
 
 ## Fotografías
 

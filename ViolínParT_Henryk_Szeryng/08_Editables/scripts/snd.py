@@ -1,6 +1,6 @@
 import numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve,resample_poly
-SR=48000;N=75*SR;r=np.random.default_rng(4)
+SR=48000;N=98*SR;from warp import inv;r=np.random.default_rng(4)
 def bp(x,a,b,o=2): return sosfilt(butter(o,[a,b],'band',fs=SR,output='sos'),x)
 def lp(x,f,o=2): return sosfilt(butter(o,f,'low',fs=SR,output='sos'),x)
 def hp(x,f,o=2): return sosfilt(butter(o,f,'high',fs=SR,output='sos'),x)
@@ -11,7 +11,8 @@ def ir(d,br,seed=1):
 def rev(x,d=2.,br=3500,wet=.4,seed=1):
     x=np.atleast_2d(x);x=np.repeat(x,2,0) if len(x)==1 else x;h=ir(d,br,seed);return np.array([np.r_[x[c],np.zeros(h.shape[1]-1)]*(1-wet)+fftconvolve(x[c],h[c])*wet for c in(0,1)])
 B={}
-def put(bus,x,t,g=1,pan=0.):
+def put(bus,x,t,g=1,pan=0.,real=False):
+    t=t if real or t==0 else inv(t)
     b=B.setdefault(bus,np.zeros((2,N)));x=np.atleast_2d(x)
     if len(x)==1: a=(pan+1)*np.pi/4;x=np.vstack([x[0]*np.cos(a),x[0]*np.sin(a)])*1.2
     i=int(t*SR);j=0
@@ -26,9 +27,10 @@ def papel(d=.6,lo=1400,hi=7500,gr=26):  # roce de papel: granos irregulares sobr
         i=r.integers(0,n);L=int(SR*r.uniform(.004,.045));k=np.exp(-np.arange(L)/(L*.3))*r.uniform(.2,1)**2;m=min(L,n-i);e[i:i+m]+=k[:m]
     x=bp(nz(d),lo,hi)*(e*1.1+.16*env(n,.35,.5))+bp(nz(d),320,1300)*.45*(.12+.5*e)*env(n,.2,.6);return x*env(n,.08,.25)*.55
 def golpe(f=95,d=.22): t=np.arange(int(d*SR))/SR;return np.sin(2*np.pi*(f*t+18*(1-np.exp(-t*40))/40*6))*np.exp(-t*22)+lp(nz(d),900)*np.exp(-t*70)*1.4
-def pagina(t,g=.5,pan=0,d=.65): put('papel',papel(d),t,g,pan);put('papel',golpe(),t+d*.45,g*.28,pan)
+def pagina(t,g=.5,pan=0,d=.65,real=False):
+    t=t if real else inv(t);put('papel',papel(d),t,g,pan,True);put('papel',golpe(),t+d*.45,g*.28,pan,True)
 
-def tramo(x,a,b,fa=1,fb=1): t=np.arange(N)/SR;return x*np.clip((t-a)/fa,0,1)*np.clip((b-t)/fb,0,1)
+def tramo(x,a,b,fa=1,fb=1): a=inv(a);b=inv(b);t=np.arange(N)/SR;return x*np.clip((t-a)/fa,0,1)*np.clip((b-t)/fb,0,1)
 def hacer():
     P=[(6.2,.45,0,.5),(6.95,.6,0,.9),(7.4,.4,-.4,.5),(7.55,.4,.4,.5),(7.7,.42,-.2,.5),(7.85,.42,.2,.5),(8.0,.45,0,.5),(10.6,.7,0,.7),(12.4,.4,.5,.6),(16.0,.5,-.5,.6),(16.1,.45,.5,.6),(16.25,.45,-.3,.6),
        (16.6,.4,-.3,.45),(17.2,.4,.3,.45),(17.8,.4,-.3,.45),(18.45,.4,.3,.45),(19.1,.42,0,.45),(20.8,.35,0,.9),(21.2,.35,-.4,.7),(21.5,.35,.4,.7),(24.0,.6,0,.9),(30.7,.55,.3,.6),(33.6,.55,-.2,1.0),(34.7,.5,0,1.1),(36.7,.55,-.4,.6),(38.0,.55,.4,.6),(41.75,.6,0,.9),(46.85,.55,.2,.7),
@@ -47,4 +49,7 @@ def hacer():
     for _ in range(18): put('sala',rev(papel(r.uniform(.2,.5),300,2200,14),1.6,1900,.6,8),r.uniform(21,23.6),r.uniform(.05,.14),r.uniform(-.8,.8))
     # telón: cierra y abre
     put('papel',bp(nz(1.2),300,2200)*env(int(1.2*SR),.4,.3),50.3,.10);put('papel',bp(nz(1.5),260,1900)*env(int(1.5*SR),.25,.5),51.6,.085)
+    for t,g,p,d in((37.0,.55,0,.8),(40.2,.5,-.5,.7),(65.0,.5,0,.8),(68.0,.4,.5,.7)): pagina(t,g,p,d,True)
+    for a,d in((37.5,.6),(38.0,.9),(38.7,.7)):
+        k=int(d*SR);q=np.arange(k)/SR;e=np.abs(np.sin(2*np.pi*q*3.7+np.sin(q*9)))**.6;put('pluma',bp(nz(d),2300,6500)[:k]*e[:k]*env(k,.05,.1),a,.040,.1,True)
     return B

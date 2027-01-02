@@ -12,36 +12,46 @@ Style: S,Libre Franklin,62,&H00E6F2FA,&H0,&H00100C0A,&H78000000,-1,0,0,0,100,100
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.21,0:00:02.11,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Henryk Szeryng{\c&HE6F2FA&} tenía\Nun {\c&H6BC4F2&}Stradivarius{\c&HE6F2FA&}
-Dialogue: 0,0:00:02.13,0:00:03.93,S,,0,0,0,,{\fad(110,90)\blur0.6}de cuarenta mil dólares.
-Dialogue: 0,0:00:04.84,0:00:06.18,S,,0,0,0,,{\fad(110,90)\blur0.6}Y lo {\c&H6BC4F2&}regaló{\c&HE6F2FA&}.
-Dialogue: 0,0:00:07.99,0:00:10.69,S,,0,0,0,,{\fad(110,90)\blur0.6}Nació en {\c&H6BC4F2&}Polonia{\c&HE6F2FA&} en {\c&H6BC4F2&}1918{\c&HE6F2FA&}.
-Dialogue: 0,0:00:10.83,0:00:12.94,S,,0,0,0,,{\fad(110,90)\blur0.6}A los catorce años\Nya tocaba a {\c&H6BC4F2&}Brahms{\c&HE6F2FA&}
-Dialogue: 0,0:00:12.96,0:00:14.20,S,,0,0,0,,{\fad(110,90)\blur0.6}con orquesta.
-Dialogue: 0,0:00:14.30,0:00:16.47,S,,0,0,0,,{\fad(110,90)\blur0.6}Seis años después\Nllegó la guerra.
-Dialogue: 0,0:00:16.89,0:00:19.10,S,,0,0,0,,{\fad(110,90)\blur0.6}Hablaba tantos idiomas\Nque el general {\c&H6BC4F2&}Sikorski{\c&HE6F2FA&}
-Dialogue: 0,0:00:19.12,0:00:20.66,S,,0,0,0,,{\fad(110,90)\blur0.6}lo hizo su {\c&H6BC4F2&}intérprete{\c&HE6F2FA&}.
-Dialogue: 0,0:00:20.68,0:00:22.31,S,,0,0,0,,{\fad(110,90)\blur0.6}Y dio más de\N{\c&H6BC4F2&}trescientos conciertos{\c&HE6F2FA&}
-Dialogue: 0,0:00:22.33,0:00:23.88,S,,0,0,0,,{\fad(110,90)\blur0.6}para soldados heridos.
-Dialogue: 0,0:00:24.56,0:00:27.53,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1942{\c&HE6F2FA&} fueron a {\c&H6BC4F2&}México{\c&HE6F2FA&}
-Dialogue: 0,0:00:27.55,0:00:30.15,S,,0,0,0,,{\fad(110,90)\blur0.6}a pedir asilo para\Nmiles de polacos.
-Dialogue: 0,0:00:30.45,0:00:32.51,S,,0,0,0,,{\fad(110,90)\blur0.6}«La interpretación\Nmás difícil de mi vida»,
-Dialogue: 0,0:00:32.53,0:00:33.49,S,,0,0,0,,{\fad(110,90)\blur0.6}la llamó.
-Dialogue: 0,0:00:34.36,0:00:35.95,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}México{\c&HE6F2FA&} dijo que sí.
-Dialogue: 0,0:00:36.35,0:00:37.47,S,,0,0,0,,{\fad(110,90)\blur0.6}Más de mil cuatrocientos
-Dialogue: 0,0:00:37.49,0:00:39.53,S,,0,0,0,,{\fad(110,90)\blur0.6}encontraron refugio\Nen {\c&H6BC4F2&}Guanajuato{\c&HE6F2FA&}.
-Dialogue: 0,0:00:39.66,0:00:41.48,S,,0,0,0,,{\fad(110,90)\blur0.6}Y él se hizo {\c&H6BC4F2&}mexicano{\c&HE6F2FA&}.
-Dialogue: 0,0:00:42.64,0:00:45.41,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1954{\c&HE6F2FA&}, {\c&H6BC4F2&}Arthur Rubinstein{\c&HE6F2FA&}
-Dialogue: 0,0:00:45.43,0:00:46.92,S,,0,0,0,,{\fad(110,90)\blur0.6}lo oyó tocar a {\c&H6BC4F2&}Bach{\c&HE6F2FA&}.
-Dialogue: 0,0:00:47.04,0:00:48.68,S,,0,0,0,,{\fad(110,90)\blur0.6}«Me hizo llorar», recordó.
-Dialogue: 0,0:00:48.70,0:00:51.40,S,,0,0,0,,{\fad(110,90)\blur0.6}Y lo animó a volver\Na los grandes escenarios.
-Dialogue: 0,0:00:52.48,0:00:53.83,S,,0,0,0,,{\fad(110,90)\blur0.6}Se hizo famoso.
-Dialogue: 0,0:00:53.85,0:00:56.13,S,,0,0,0,,{\fad(110,90)\blur0.6}Y empezó a {\c&H6BC4F2&}regalar{\c&HE6F2FA&}\Nsus violines.
-Dialogue: 0,0:00:56.15,0:00:58.33,S,,0,0,0,,{\fad(110,90)\blur0.6}El {\c&H6BC4F2&}Stradivarius{\c&HE6F2FA&},\Na {\c&H6BC4F2&}Jerusalén{\c&HE6F2FA&}.
-Dialogue: 0,0:00:58.35,0:00:59.96,S,,0,0,0,,{\fad(110,90)\blur0.6}Un {\c&H6BC4F2&}Guarneri{\c&HE6F2FA&}, a {\c&H6BC4F2&}México{\c&HE6F2FA&}.
-Dialogue: 0,0:00:59.98,0:01:01.69,S,,0,0,0,,{\fad(110,90)\blur0.6}Otros, a sus alumnos.
-Dialogue: 0,0:01:02.24,0:01:03.13,S,,0,0,0,,{\fad(110,90)\blur0.6}¿Por qué?
-Dialogue: 0,0:01:03.15,0:01:05.95,S,,0,0,0,,{\fad(110,90)\blur0.6}«La {\c&H6BC4F2&}posesión{\c&HE6F2FA&}\Nno es solo física», explicó.
-Dialogue: 0,0:01:05.99,0:01:08.76,S,,0,0,0,,{\fad(110,90)\blur0.6}Sentía que seguía {\c&H6BC4F2&}vibrando{\c&HE6F2FA&}\Ncon quienes los tocaban.
-Dialogue: 0,0:01:11.07,0:01:11.76,S,,0,0,0,,{\an5\pos(540,1392)\fad(110,90)\blur0.6}¿De quien {\c&H6BC4F2&}lo tiene{\c&HE6F2FA&}
-Dialogue: 0,0:01:11.78,0:01:13.27,S,,0,0,0,,{\an5\pos(540,1392)\fad(110,90)\blur0.6}o de quien\N{\c&H6BC4F2&}lo hace sonar{\c&HE6F2FA&}?
+Dialogue: 0,0:00:00.22,0:00:02.78,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Henryk Szeryng{\c&HE6F2FA&} tenía\Nun {\c&H6BC4F2&}Stradivarius{\c&HE6F2FA&}.
+Dialogue: 0,0:00:02.80,0:00:04.94,S,,0,0,0,,{\fad(110,90)\blur0.6}Pagó por él\N{\c&H6BC4F2&}cuarenta mil dólares{\c&HE6F2FA&}.
+Dialogue: 0,0:00:04.96,0:00:06.74,S,,0,0,0,,{\fad(110,90)\blur0.6}En 2025, otro se subastó
+Dialogue: 0,0:00:06.76,0:00:08.38,S,,0,0,0,,{\fad(110,90)\blur0.6}por más de\N{\c&H6BC4F2&}once millones{\c&HE6F2FA&}.
+Dialogue: 0,0:00:08.66,0:00:10.25,S,,0,0,0,,{\fad(110,90)\blur0.6}Y él {\c&H6BC4F2&}lo regaló{\c&HE6F2FA&}.
+Dialogue: 0,0:00:12.07,0:00:14.76,S,,0,0,0,,{\fad(110,90)\blur0.6}Nació en {\c&H6BC4F2&}Polonia{\c&HE6F2FA&} en {\c&H6BC4F2&}1918{\c&HE6F2FA&}.
+Dialogue: 0,0:00:14.88,0:00:16.99,S,,0,0,0,,{\fad(110,90)\blur0.6}A los catorce años\Nya tocaba a {\c&H6BC4F2&}Brahms{\c&HE6F2FA&}
+Dialogue: 0,0:00:17.01,0:00:18.23,S,,0,0,0,,{\fad(110,90)\blur0.6}con orquesta.
+Dialogue: 0,0:00:18.25,0:00:21.84,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1939{\c&HE6F2FA&}, la Alemania nazi\Ny la Unión Soviética
+Dialogue: 0,0:00:21.86,0:00:23.31,S,,0,0,0,,{\fad(110,90)\blur0.6}invadieron su país.
+Dialogue: 0,0:00:23.69,0:00:24.83,S,,0,0,0,,{\fad(110,90)\blur0.6}Hablaba tantos idiomas
+Dialogue: 0,0:00:24.85,0:00:27.15,S,,0,0,0,,{\fad(110,90)\blur0.6}que fue {\c&H6BC4F2&}intérprete{\c&HE6F2FA&}\Ndel general {\c&H6BC4F2&}Sikorski{\c&HE6F2FA&},
+Dialogue: 0,0:00:27.17,0:00:28.95,S,,0,0,0,,{\fad(110,90)\blur0.6}el {\c&H6BC4F2&}primer ministro{\c&HE6F2FA&} de Polonia,
+Dialogue: 0,0:00:28.97,0:00:30.68,S,,0,0,0,,{\fad(110,90)\blur0.6}exiliado en Londres.
+Dialogue: 0,0:00:30.73,0:00:32.35,S,,0,0,0,,{\fad(110,90)\blur0.6}Y dio más de\N{\c&H6BC4F2&}trescientos conciertos{\c&HE6F2FA&}
+Dialogue: 0,0:00:32.37,0:00:33.74,S,,0,0,0,,{\fad(110,90)\blur0.6}para {\c&H6BC4F2&}soldados aliados{\c&HE6F2FA&}, heridos
+Dialogue: 0,0:00:33.76,0:00:35.64,S,,0,0,0,,{\fad(110,90)\blur0.6}en la {\c&H6BC4F2&}Segunda Guerra Mundial{\c&HE6F2FA&}.
+Dialogue: 0,0:00:36.24,0:00:38.04,S,,0,0,0,,{\fad(110,90)\blur0.6}Los soviéticos habían\Ndeportado a {\c&H6BC4F2&}Siberia{\c&HE6F2FA&}
+Dialogue: 0,0:00:38.06,0:00:40.54,S,,0,0,0,,{\fad(110,90)\blur0.6}a miles de polacos,\Nque se quedaron sin hogar.
+Dialogue: 0,0:00:40.71,0:00:43.67,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1942{\c&HE6F2FA&}, Sikorski y Szeryng
+Dialogue: 0,0:00:43.69,0:00:46.43,S,,0,0,0,,{\fad(110,90)\blur0.6}fueron a {\c&H6BC4F2&}México{\c&HE6F2FA&}\Na pedir asilo para ellos.
+Dialogue: 0,0:00:46.45,0:00:48.57,S,,0,0,0,,{\fad(110,90)\blur0.6}«La interpretación\Nmás difícil de mi vida»,
+Dialogue: 0,0:00:48.59,0:00:49.56,S,,0,0,0,,{\fad(110,90)\blur0.6}la llamó.
+Dialogue: 0,0:00:50.45,0:00:52.07,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}México{\c&HE6F2FA&} dijo que sí.
+Dialogue: 0,0:00:52.25,0:00:54.51,S,,0,0,0,,{\fad(110,90)\blur0.6}Más de mil cuatrocientos,\N{\c&H6BC4F2&}familias y niños{\c&HE6F2FA&},
+Dialogue: 0,0:00:54.53,0:00:56.72,S,,0,0,0,,{\fad(110,90)\blur0.6}encontraron refugio\Nen {\c&H6BC4F2&}Guanajuato{\c&HE6F2FA&}.
+Dialogue: 0,0:00:56.74,0:00:58.53,S,,0,0,0,,{\fad(110,90)\blur0.6}Y él se hizo {\c&H6BC4F2&}mexicano{\c&HE6F2FA&}.
+Dialogue: 0,0:00:59.88,0:01:02.16,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1954{\c&HE6F2FA&}, en un hotel
+Dialogue: 0,0:01:02.18,0:01:03.72,S,,0,0,0,,{\fad(110,90)\blur0.6}de la {\c&H6BC4F2&}Ciudad de México{\c&HE6F2FA&},
+Dialogue: 0,0:01:03.74,0:01:05.54,S,,0,0,0,,{\fad(110,90)\blur0.6}tocó a {\c&H6BC4F2&}Bach{\c&HE6F2FA&} para\N{\c&H6BC4F2&}Arthur Rubinstein{\c&HE6F2FA&}:
+Dialogue: 0,0:01:05.56,0:01:08.99,S,,0,0,0,,{\fad(110,90)\blur0.6}polaco como él y uno de los\N{\c&H6BC4F2&}grandes pianistas{\c&HE6F2FA&} del siglo.
+Dialogue: 0,0:01:09.03,0:01:11.28,S,,0,0,0,,{\fad(110,90)\blur0.6}«Me hizo llorar»,\Nrecordó Rubinstein.
+Dialogue: 0,0:01:11.30,0:01:14.00,S,,0,0,0,,{\fad(110,90)\blur0.6}Y lo animó a volver\Na los grandes escenarios.
+Dialogue: 0,0:01:15.33,0:01:16.67,S,,0,0,0,,{\fad(110,90)\blur0.6}Se hizo famoso.
+Dialogue: 0,0:01:16.69,0:01:18.98,S,,0,0,0,,{\fad(110,90)\blur0.6}Y empezó a {\c&H6BC4F2&}regalar{\c&HE6F2FA&}\Nsus violines.
+Dialogue: 0,0:01:19.00,0:01:21.18,S,,0,0,0,,{\fad(110,90)\blur0.6}El {\c&H6BC4F2&}Stradivarius{\c&HE6F2FA&},\Na {\c&H6BC4F2&}Jerusalén{\c&HE6F2FA&}.
+Dialogue: 0,0:01:21.20,0:01:22.80,S,,0,0,0,,{\fad(110,90)\blur0.6}Un {\c&H6BC4F2&}Guarneri{\c&HE6F2FA&}, a {\c&H6BC4F2&}México{\c&HE6F2FA&}.
+Dialogue: 0,0:01:22.82,0:01:24.54,S,,0,0,0,,{\fad(110,90)\blur0.6}Otros, a sus alumnos.
+Dialogue: 0,0:01:25.09,0:01:25.99,S,,0,0,0,,{\fad(110,90)\blur0.6}¿Por qué?
+Dialogue: 0,0:01:26.01,0:01:28.82,S,,0,0,0,,{\fad(110,90)\blur0.6}«La {\c&H6BC4F2&}posesión{\c&HE6F2FA&}\Nno es solo física», explicó.
+Dialogue: 0,0:01:28.84,0:01:31.70,S,,0,0,0,,{\fad(110,90)\blur0.6}Sentía que seguía {\c&H6BC4F2&}vibrando{\c&HE6F2FA&}\Ncon quienes los tocaban.
+Dialogue: 0,0:01:33.92,0:01:34.60,S,,0,0,0,,{\an5\pos(540,1392)\fad(110,90)\blur0.6}¿De quien {\c&H6BC4F2&}lo tiene{\c&HE6F2FA&}
+Dialogue: 0,0:01:34.62,0:01:36.10,S,,0,0,0,,{\an5\pos(540,1392)\fad(110,90)\blur0.6}o de quien\N{\c&H6BC4F2&}lo hace sonar{\c&HE6F2FA&}?

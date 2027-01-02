@@ -1,6 +1,6 @@
 import subprocess as s,numpy as np,sys
 from concurrent.futures import ThreadPoolExecutor as X
-S=dict(zip(range(1,9),(0,235,512,744,1035,1276,1545,1864)))
+S=dict(zip(range(1,9),(0,358,715,1083,1519,1788,2231,2550)))
 def f(k):
     b=s.run(['ffmpeg','-v','error','-threads','1','-i',f'cl/e{k}.mp4','-vf','scale=108:192:flags=area,format=gray','-f','rawvideo','-'],capture_output=True).stdout
     a=np.frombuffer(b,'uint8').reshape(-1,192,108).astype('float32');d=np.abs(np.diff(a,axis=0)).mean((1,2));m=np.array([np.median(d[max(0,i-6):i+7]) for i in range(len(d))]);z=[(round((S[k]+i+1)/30,2),round(float(d[i]),1),round(float(m[i]),1)) for i in range(len(d)) if d[i]>2.5*m[i]+1.2];return k,len(a),z,a[0],a[-1]
