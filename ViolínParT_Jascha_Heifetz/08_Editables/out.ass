@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Libre Franklin,62,&H00E6F2FA,&H0,&H00100C0A,&H78000000,-1,0,0,0,100,100,0,0,1,4.5,2.5,2,110,110,352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.24,0:00:01.26,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Jascha Heifetz{\c&HE6F2FA&} llenaba
+Dialogue: 0,0:00:01.28,0:00:03.14,S,,0,0,0,,{\fad(110,90)\blur0.6}los mejores\N{\c&H6BC4F2&}teatros del mundo{\c&HE6F2FA&}.
+Dialogue: 0,0:00:03.20,0:00:04.38,S,,0,0,0,,{\fad(110,90)\blur0.6}Pero una de las mejores
+Dialogue: 0,0:00:04.40,0:00:05.96,S,,0,0,0,,{\fad(110,90)\blur0.6}actuaciones de su vida,\Ndecía él,
+Dialogue: 0,0:00:05.98,0:00:07.71,S,,0,0,0,,{\fad(110,90)\blur0.6}tuvo {\c&H6BC4F2&}un solo espectador{\c&HE6F2FA&}.
+Dialogue: 0,0:00:09.38,0:00:11.27,S,,0,0,0,,{\fad(110,90)\blur0.6}Nació en {\c&H6BC4F2&}1901{\c&HE6F2FA&} en {\c&H6BC4F2&}Vilna{\c&HE6F2FA&},
+Dialogue: 0,0:00:11.29,0:00:13.01,S,,0,0,0,,{\fad(110,90)\blur0.6}hoy capital de Lituania.
+Dialogue: 0,0:00:13.20,0:00:13.92,S,,0,0,0,,{\fad(110,90)\blur0.6}A los {\c&H6BC4F2&}ocho años{\c&HE6F2FA&}
+Dialogue: 0,0:00:13.94,0:00:16.54,S,,0,0,0,,{\fad(110,90)\blur0.6}tocó en público el concierto\Nde {\c&H6BC4F2&}Mendelssohn{\c&HE6F2FA&}.
+Dialogue: 0,0:00:17.70,0:00:20.55,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}1917{\c&HE6F2FA&}, en plena\N{\c&H6BC4F2&}Revolución rusa{\c&HE6F2FA&},
+Dialogue: 0,0:00:20.57,0:00:22.89,S,,0,0,0,,{\fad(110,90)\blur0.6}su familia emigró\Na Estados Unidos.
+Dialogue: 0,0:00:22.97,0:00:24.34,S,,0,0,0,,{\fad(110,90)\blur0.6}Ese otoño, con {\c&H6BC4F2&}dieciséis años{\c&HE6F2FA&},
+Dialogue: 0,0:00:24.36,0:00:26.83,S,,0,0,0,,{\fad(110,90)\blur0.6}debutó en el {\c&H6BC4F2&}Carnegie Hall{\c&HE6F2FA&}\Nde Nueva York.
+Dialogue: 0,0:00:28.29,0:00:30.40,S,,0,0,0,,{\fad(110,90)\blur0.6}En un palco, el violinista\N{\c&H6BC4F2&}Mischa Elman{\c&HE6F2FA&}
+Dialogue: 0,0:00:30.42,0:00:31.38,S,,0,0,0,,{\fad(110,90)\blur0.6}se secó la frente:
+Dialogue: 0,0:00:31.40,0:00:33.02,S,,0,0,0,,{\fad(110,90)\blur0.6}«Hace bastante calor».
+Dialogue: 0,0:00:33.19,0:00:34.46,S,,0,0,0,,{\fad(110,90)\blur0.6}A su lado, el pianista
+Dialogue: 0,0:00:34.48,0:00:36.74,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Leopold Godowsky{\c&HE6F2FA&} le contestó:
+Dialogue: 0,0:00:36.91,0:00:38.47,S,,0,0,0,,{\fad(110,90)\blur0.6}«Para los violinistas, quizá.
+Dialogue: 0,0:00:38.49,0:00:40.29,S,,0,0,0,,{\fad(110,90)\blur0.6}Para los pianistas, {\c&H6BC4F2&}no{\c&HE6F2FA&}».
+Dialogue: 0,0:00:42.10,0:00:43.67,S,,0,0,0,,{\fad(110,90)\blur0.6}En la {\c&H6BC4F2&}Segunda Guerra Mundial{\c&HE6F2FA&},
+Dialogue: 0,0:00:43.69,0:00:45.21,S,,0,0,0,,{\fad(110,90)\blur0.6}ya ciudadano estadounidense,
+Dialogue: 0,0:00:45.23,0:00:47.03,S,,0,0,0,,{\fad(110,90)\blur0.6}dio más de\N{\c&H6BC4F2&}trescientos conciertos{\c&HE6F2FA&}
+Dialogue: 0,0:00:47.05,0:00:48.78,S,,0,0,0,,{\fad(110,90)\blur0.6}para las tropas aliadas.
+Dialogue: 0,0:00:48.80,0:00:50.89,S,,0,0,0,,{\fad(110,90)\blur0.6}A veces, subido\Na un {\c&H6BC4F2&}camión{\c&HE6F2FA&}.
+Dialogue: 0,0:00:52.10,0:00:54.47,S,,0,0,0,,{\fad(110,90)\blur0.6}En {\c&H6BC4F2&}Italia{\c&HE6F2FA&}, en {\c&H6BC4F2&}1944{\c&HE6F2FA&},
+Dialogue: 0,0:00:54.49,0:00:56.28,S,,0,0,0,,{\fad(110,90)\blur0.6}unos aviones alemanes\Ninterrumpieron
+Dialogue: 0,0:00:56.30,0:00:58.08,S,,0,0,0,,{\fad(110,90)\blur0.6}el {\c&H6BC4F2&}Ave Maria{\c&HE6F2FA&} de Schubert.
+Dialogue: 0,0:00:58.18,0:00:59.70,S,,0,0,0,,{\fad(110,90)\blur0.6}Un soldado le quitó el violín
+Dialogue: 0,0:00:59.72,0:01:01.37,S,,0,0,0,,{\fad(110,90)\blur0.6}y corrió a {\c&H6BC4F2&}esconderlo{\c&HE6F2FA&}.
+Dialogue: 0,0:01:04.20,0:01:05.60,S,,0,0,0,,{\fad(110,90)\blur0.6}«Supongo que vale más que yo»,
+Dialogue: 0,0:01:05.62,0:01:06.89,S,,0,0,0,,{\fad(110,90)\blur0.6}bromeó Heifetz.
+Dialogue: 0,0:01:08.28,0:01:10.01,S,,0,0,0,,{\fad(110,90)\blur0.6}Otra vez, por una\N{\c&H6BC4F2&}tormenta tropical{\c&HE6F2FA&},
+Dialogue: 0,0:01:10.03,0:01:11.73,S,,0,0,0,,{\fad(110,90)\blur0.6}solo acudió {\c&H6BC4F2&}un soldado{\c&HE6F2FA&}.
+Dialogue: 0,0:01:11.76,0:01:14.06,S,,0,0,0,,{\fad(110,90)\blur0.6}Se sentó lejos,\Nen la {\c&H6BC4F2&}última fila{\c&HE6F2FA&}.
+Dialogue: 0,0:01:14.33,0:01:16.65,S,,0,0,0,,{\fad(110,90)\blur0.6}Heifetz no suspendió\Nel recital.
+Dialogue: 0,0:01:16.67,0:01:17.94,S,,0,0,0,,{\fad(110,90)\blur0.6}{\c&H6BC4F2&}Tocó para él{\c&HE6F2FA&}.
+Dialogue: 0,0:01:23.14,0:01:24.63,S,,0,0,0,,{\fad(110,90)\blur0.6}Años después, dijo que aquella
+Dialogue: 0,0:01:24.65,0:01:27.27,S,,0,0,0,,{\fad(110,90)\blur0.6}había sido una de sus\N{\c&H6BC4F2&}mejores actuaciones{\c&HE6F2FA&}.
+Dialogue: 0,0:01:29.61,0:01:31.58,S,,0,0,0,,{\an5\pos(540,1420)\fad(110,90)\blur0.6}para que un concierto\N{\c&H6BC4F2&}valga la pena{\c&HE6F2FA&}?
