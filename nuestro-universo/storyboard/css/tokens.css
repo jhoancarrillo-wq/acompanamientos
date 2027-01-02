@@ -1,0 +1,24 @@
+/* Nuestro universo · tokens de diseño. Única fuente de color, tipo, espacio y movimiento. */
+@font-face{font-family:"Cormorant Garamond";src:url(../fuentes/cormorant-garamond-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(../fuentes/cormorant-garamond-latin-wght-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(../fuentes/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"La Belle Aurore";src:url(../fuentes/la-belle-aurore-latin-400-normal.woff2) format("woff2");font-display:swap}
+:root{
+  /* paleta base */
+  --marfil:#F6F0E7;--borgona:#722F37;--rosa:#D6A3A9;--terracota:#B97860;--dorado:#BBA16A;
+  /* derivados: mismos tonos, ajustados para que el texto se lea (AA) */
+  --papel:#FDFAF4;--arena:#EBDFD0;--rosa-claro:#F1DEDB;--terracota-claro:#E6C9BA;--dorado-claro:#E9DDBF;
+  --vino:#4A1C23;--noche:#1E1014;--noche-2:#2E191E;
+  --terracota-hondo:#874B37;--dorado-hondo:#6F5A29;
+  --tinta:#321C1E;--tinta-2:#6B504C;
+  /* semánticos */
+  --fondo:var(--marfil);--sup:var(--papel);--tx:var(--tinta);--tx-2:var(--tinta-2);--linea:#DCCBBB;--acento:var(--borgona);--sobre-acento:#FBF5EC;--tenue:var(--arena);
+  --titulo:"Cormorant Garamond","Iowan Old Style",Palatino,Georgia,serif;
+  --texto:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mano:"La Belle Aurore","Segoe Script",cursive;
+  --r-s:12px;--r-m:18px;--r-l:28px;--r-full:999px;
+  --sombra-1:0 1px 2px rgba(74,28,35,.06),0 6px 18px rgba(74,28,35,.07);
+  --sombra-2:0 2px 4px rgba(50,20,20,.12),0 14px 30px rgba(50,20,20,.18);
+  --suave:cubic-bezier(.22,.8,.24,1);--t-1:.2s;--t-2:.45s;--t-3:.9s;
+}
+.osc{--fondo:#1E1014;--sup:#2B181C;--tx:#F6EDE2;--tx-2:#CDB3AC;--linea:#4A3034;--acento:#E3B3B7;--sobre-acento:#2A1216;--tenue:#3A2226}

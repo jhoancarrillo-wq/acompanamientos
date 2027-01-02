@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Nuestro universo</title>
+<meta name="claude:search" content="Storyboard de alta fidelidad y sistema de diseño de «Nuestro universo», una aplicación privada para parejas. Muestra 12 pantallas de iPhone, un prototipo que se puede recorrer, el modo oscuro y los componentes. Paleta marfil, borgoña, rosa, terracota y dorado, con fotografías cálidas y datos ficticios.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/pantallas.css"><link rel="stylesheet" href="css/pagina.css">
+</head>
+<body>
+<section class="abre"><div class="w"><div><span id="marca"></span><h1>Nuestro universo</h1><p>365 días construyendo juntos. Doce pantallas para decidir cómo se sentirá el lugar antes de construirlo.</p><div class="acc"><button class="ac" id="recorrer">Recorrer el prototipo</button><a class="ac s" href="#pantallas">Ver las 12 pantallas</a></div></div><div class="trio" id="trio" aria-hidden="true" inert></div></div></section>
+
+<section class="sb" id="pantallas"><div class="w"><h2>Las doce pantallas</h2><p class="ent">Toca cualquiera para abrirla y usarla: la navegación, los votos, el calendario y el sobre responden. Nombres, fechas, cifras y fotografías son ficticios.</p><ol class="doce" id="doce"></ol></div></section>
+
+<section class="noche"><div class="w"><div><h2>De noche, la misma casa con menos luz</h2><p>El modo oscuro no es negro: es vino muy profundo, con el borgoña convertido en rosa para que los textos sigan siendo cómodos de leer. Cartas y Sueños conservan su ambiente propio en los dos modos.</p></div><div class="dos" id="dos" aria-hidden="true" inert></div></div></section>
+
+<section class="ds" id="sistema"><div class="w"><h2>Sistema de diseño</h2><p class="ent">Todo lo que se ve arriba está hecho con estas piezas.</p><div id="piezas"></div></div></section>
+
+<section class="pen"><div class="w"><h2>Lo que necesito de ustedes</h2><ol>
+<li><b>¿Aprueban la dirección visual?</b>Pueden señalar pantallas concretas: «la 7 más clara», «la 11 sin estrellas».</li>
+<li><b>¿Cada sección con su propio color, o todas sobre marfil?</b>Propongo lo primero: Recuerdos en rosa, Cartas en borgoña, Sueños de noche y el resumen anual en dorado.</li>
+<li><b>¿El hilo como señal de progreso?</b>Dos hebras que se trenzan a medida que viven cosas. Reemplaza la barra y el porcentaje, y nunca marca lo que faltó en rojo.</li></ol></div></section>
+
+<footer><div class="w">Las fotografías provisionales son CC0 (dominio público), tomadas de Wikimedia Commons. Ninguna muestra a ustedes.<details><summary>Ver el origen de cada fotografía</summary><ul id="cred"></ul></details></div></footer>
+
+<dialog id="proto" aria-label="Prototipo"><div class="pro"><div class="lista" id="lista"></div><div class="tel" id="telp"><div class="esc"></div></div><div class="lado"><h2 id="pt"></h2><p id="pd"></p><div class="ctl"><button id="pa" aria-label="Pantalla anterior"></button><button id="ps" aria-label="Pantalla siguiente"></button><button id="po" aria-pressed="false"></button><button id="pc"></button></div></div>
+<div class="movil"><button id="mc" aria-label="Cerrar"></button><button id="ma" aria-label="Anterior"></button><span id="mt"></span><button id="ms" aria-label="Siguiente"></button><button id="mo" aria-label="Cambiar entre claro y oscuro"></button></div></div></dialog>
+<script src="js/piezas.js"></script><script src="js/pantallas.js"></script><script src="js/creditos.js"></script><script src="js/pagina.js"></script>
+</body></html>
